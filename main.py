@@ -3,9 +3,8 @@
 import os
 
 ENTRY = (
-    "Vampire, if our sunscreen fails and you turn to ash, the next bottle "
-    "is free. It will not fail: this is the first SPF tested on undead "
-    "skin, not tourists."
+    "Van Helsing retired. The sun did not. Buy our sunscreen, tested on "
+    "skin older than sunscreen, and if noon wins, we refund your sire."
 )
 
 # The harness runs this program twice and compares the bytes, so the
