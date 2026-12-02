@@ -1,10 +1,16 @@
-"""Write the sunscreen pitch line to entry.txt."""
+"""Write the sunscreen pitch line to entry.txt.
+
+Round 1 ranked the first line 1638 of 1935: it never said the word
+vampire and its guarantee needed decoding. This revision names the
+vampire and the SPF up front, prices the bottle against 600 years of
+thrall wages, offers a dawn test as proof, and ends on the firing.
+"""
 
 import os
 
 ENTRY = (
-    "Van Helsing retired. The sun did not. Buy our sunscreen, tested on "
-    "skin older than sunscreen, and if noon wins, we refund your sire."
+    "Vampire, 600 years of wages for a daylight thrall, and our SPF 100 "
+    "sunscreen costs $9, less than his lunch. Test it at dawn. Fire him at noon."
 )
 
 # The harness runs this program twice and compares the bytes, so the
