@@ -1,16 +1,18 @@
 """Write the sunscreen pitch line to entry.txt.
 
-Round 1 ranked the first line 1638 of 1935: it never said the word
-vampire and its guarantee needed decoding. This revision names the
-vampire and the SPF up front, prices the bottle against 600 years of
-thrall wages, offers a dawn test as proof, and ends on the firing.
+Round 2 ranked the thrall-wages line 206 of 2720: its payroll joke
+had no scene a reader could picture. The lines above it won with a
+specific moment and a stake. This revision puts the vampire in a
+custody hearing at 10 a.m., where missing it proves his ex's line
+that Dad only exists after dark, and ends on keeping his weekends.
 """
 
 import os
 
 ENTRY = (
-    "Vampire, 600 years of wages for a daylight thrall, and our SPF 100 "
-    "sunscreen costs $9, less than his lunch. Test it at dawn. Fire him at noon."
+    "Vampire, custody hearing Tuesday, 10 a.m. Miss it and your ex wins: "
+    "'Dad only exists after dark.' SPF 100 sunscreen: test at dawn, "
+    "show up, keep your weekends."
 )
 
 # The harness runs this program twice and compares the bytes, so the
